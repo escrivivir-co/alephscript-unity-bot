@@ -1,0 +1,50 @@
+{
+  "name": "com.escrivivir.proserpina-bot",
+  "version": "1.0.0",
+  "displayName": "ProserpinaBot Unity",
+  "description": "Unity implementation of ProserpinaBot for AlephScript DevOps and MCP integration. Provides Socket.IO connectivity, health monitoring, resource management, and DevOps automation capabilities.",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/escrivivir-co/proserpina-unity-bot",
+  "changelogUrl": "https://github.com/escrivivir-co/proserpina-unity-bot/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/escrivivir-co/proserpina-unity-bot/blob/main/LICENSE",
+  "keywords": [
+    "socket.io",
+    "mcp",
+    "devops",
+    "automation",
+    "alephscript",
+    "bot",
+    "networking"
+  ],
+  "author": {
+    "name": "Escrivivir Co",
+    "email": "info@escrivivir.co",
+    "url": "https://escrivivir.co"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.0.2",
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "samples": [
+    {
+      "displayName": "Basic ProserpinaBot Example",
+      "description": "Basic example showing how to integrate ProserpinaBot into Unity",
+      "path": "Samples~/BasicExample"
+    },
+    {
+      "displayName": "DevOps Integration Example",
+      "description": "Advanced example showcasing DevOps automation features",
+      "path": "Samples~/DevOpsExample"
+    },
+    {
+      "displayName": "MCP Server Integration",
+      "description": "Example of connecting to and managing MCP servers",
+      "path": "Samples~/MCPExample"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/escrivivir-co/proserpina-unity-bot.git"
+  }
+}
