@@ -1,13 +1,12 @@
 {
-  "name": "com.escrivivir.proserpina-bot",
+  "name": "alephscript-unity-bot",
   "version": "1.0.0",
-  "displayName": "ProserpinaBot Unity",
+  "type": "module",
+  "license": "AIPL",
+  "displayName": "Alephscript Unity Bot",
   "description": "Unity implementation of ProserpinaBot for AlephScript DevOps and MCP integration. Provides Socket.IO connectivity, health monitoring, resource management, and DevOps automation capabilities.",
   "unity": "2021.3",
   "unityRelease": "0f1",
-  "documentationUrl": "https://github.com/escrivivir-co/proserpina-unity-bot",
-  "changelogUrl": "https://github.com/escrivivir-co/proserpina-unity-bot/blob/main/CHANGELOG.md",
-  "licensesUrl": "https://github.com/escrivivir-co/proserpina-unity-bot/blob/main/LICENSE",
   "keywords": [
     "socket.io",
     "mcp",
@@ -19,7 +18,7 @@
   ],
   "author": {
     "name": "Escrivivir Co",
-    "email": "info@escrivivir.co",
+    "email": "secretaria@escrivivir.co",
     "url": "https://escrivivir.co"
   },
   "dependencies": {
@@ -43,8 +42,8 @@
       "path": "Samples~/MCPExample"
     }
   ],
-  "repository": {
+  "repository":  {
     "type": "git",
-    "url": "https://github.com/escrivivir-co/proserpina-unity-bot.git"
+    "url": "https://github.com/escrivivir-co/alephscript-unity-bot"
   }
 }
